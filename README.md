@@ -27,6 +27,7 @@
 | `اختصار_نص` | `textwrap.shorten` | دالة |
 | `إزالة_التفافات` | `textwrap.dedent` | دالة |
 | `إزاحة_نص` | `textwrap.indent` | دالة |
+| `التفاف_نص` | `textwrap.fill` | دالة |
 
 ## الملفات
 
