@@ -9,6 +9,7 @@ TEXTWRAP_FUNCS = {
     "اختصار_نص": "textwrap.shorten",
     "إزالة_التفافات": "textwrap.dedent",
     "إزاحة_نص": "textwrap.indent",
+    "التفاف_نص": "textwrap.fill",
 }
 
 TEXTWRAP_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(TEXTWRAP_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
